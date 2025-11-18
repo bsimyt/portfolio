@@ -1,13 +1,12 @@
 // Require images so webpack knows to include them
-const saitama1 = require('../public/saitama1.png');
-const saitama2 = require('../public/saitama2.png');
-const saitama3 = require('../public/saitama3.png');
+const SZN_logo = require('../public/SZN_logo.png');
+const wechat = require('../public/Weixin-Image_20230821092507-1024x768.png');
 
 // ===== IMAGE CAROUSEL JS =====
 const imageUrls = [
-  saitama1,
-  saitama2,
-  saitama3
+  SZN_logo,
+  image,
+  
   // Add more image filenames here if needed
 ];
 
